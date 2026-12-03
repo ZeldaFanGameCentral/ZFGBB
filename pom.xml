@@ -43,7 +43,7 @@
     <mybatis-spring.version>4.1.0</mybatis-spring.version>
     <mybatis.version>3.6.0</mybatis.version>
     <mysql-connector.version>26.10.0</mysql-connector.version>
-    <postgresql.version>42.7.14</postgresql.version>
+    <postgresql.version>42.7.15</postgresql.version>
     <flyway.version>13.13.0</flyway.version>
     <jsoup.version>1.24.1</jsoup.version>
 
