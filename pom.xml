@@ -9,7 +9,7 @@
   <parent>
     <groupId>org.springframework.boot</groupId>
     <artifactId>spring-boot-starter-parent</artifactId>
-    <version>4.2.0</version>
+    <version>4.2.1</version>
     <relativePath/>
   </parent>
 
@@ -33,7 +33,7 @@
 
     <m2e.apt.activation>jdt_apt</m2e.apt.activation>
 
-    <mapstruct.version>1.7.0.Beta2</mapstruct.version>
+    <mapstruct.version>1.7.0.RC1</mapstruct.version>
     <lombok.version>1.18.48</lombok.version>
     <modelmapper.version>3.2.8</modelmapper.version>
     <commons-lang3.version>3.20.0</commons-lang3.version>
@@ -44,7 +44,7 @@
     <mybatis.version>3.6.0</mybatis.version>
     <mysql-connector.version>26.10.0</mysql-connector.version>
     <postgresql.version>42.7.15</postgresql.version>
-    <flyway.version>13.14.0</flyway.version>
+    <flyway.version>13.15.0</flyway.version>
     <jsoup.version>1.24.1</jsoup.version>
 
     <testcontainers.version>2.0.5</testcontainers.version>
