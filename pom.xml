@@ -33,7 +33,7 @@
 
     <m2e.apt.activation>jdt_apt</m2e.apt.activation>
 
-    <mapstruct.version>1.7.0.RC1</mapstruct.version>
+    <mapstruct.version>1.7.0</mapstruct.version>
     <lombok.version>1.18.48</lombok.version>
     <modelmapper.version>3.2.8</modelmapper.version>
     <commons-lang3.version>3.20.0</commons-lang3.version>
